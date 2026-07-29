@@ -1,0 +1,4 @@
+framework module Verifeye {
+  header "Verifeye-Swift.h"
+  requires objc
+}

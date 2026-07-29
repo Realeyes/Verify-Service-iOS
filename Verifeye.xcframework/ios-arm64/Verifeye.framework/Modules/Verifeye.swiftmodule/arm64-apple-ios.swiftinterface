@@ -1,0 +1,86 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.1.2 effective-5.10 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
+// swift-module-flags: -target arm64-apple-ios16.0 -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name Verifeye
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -interface-compiler-version 6.1.2
+import AVFoundation
+import Combine
+import CoreText
+import CryptoKit
+import DeveloperToolsSupport
+import Foundation
+import Swift
+import SwiftUI
+import UIKit
+import Vision
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+import os
+public enum ConsentSkipMode : Swift.String {
+  case skipIfCameraGranted
+  case alwaysSkip
+  public init?(rawValue: Swift.String)
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+public struct HeadlessCallbacks {
+  public var onVerificationStarting: (() -> Swift.Void)?
+  public var onBeforeCameraAccess: (() -> Swift.Void)?
+  public var onAfterCameraAccess: (() -> Swift.Void)?
+  public init(onVerificationStarting: (() -> Swift.Void)? = nil, onBeforeCameraAccess: (() -> Swift.Void)? = nil, onAfterCameraAccess: (() -> Swift.Void)? = nil)
+}
+public enum Region {
+  case eu
+  case us
+  public static func == (a: Verifeye.Region, b: Verifeye.Region) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
+    get
+  }
+}
+public enum VerifeyePresenter {
+  @_Concurrency.MainActor public static func present(from presenting: UIKit.UIViewController, request: Verifeye.VerifeyeRequest, completion: @escaping (Verifeye.VerifeyeResult) -> Swift.Void)
+}
+public struct VerifeyeRequest {
+  public let sessionId: Swift.String
+  public let accessToken: Swift.String
+  public let region: Verifeye.Region
+  public let consentSkipMode: Verifeye.ConsentSkipMode?
+  public let headless: Swift.Bool
+  public let showVerificationSessionId: Swift.Bool
+  public init(sessionId: Swift.String, accessToken: Swift.String, region: Verifeye.Region = .eu, consentSkipMode: Verifeye.ConsentSkipMode? = nil, headless: Swift.Bool = false, showVerificationSessionId: Swift.Bool = false)
+}
+public enum VerifeyeResult {
+  case completed(sessionId: Swift.String)
+  case serviceError(operation: Verifeye.VerifyServiceOperation)
+  case canceled
+}
+public enum VerifyServiceOperation : Swift.String {
+  case initSession
+  case captureImage
+  case verify
+  case unknown
+  public init?(rawValue: Swift.String)
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+@_Concurrency.MainActor @preconcurrency public struct VerifyVerifier : SwiftUICore.View {
+  @_Concurrency.MainActor @preconcurrency public init(sessionId: Swift.String, accessToken: Swift.String, onVerificationCompleted: @escaping (Swift.String) -> Swift.Void, region: Verifeye.Region = .eu, onServiceError: ((Verifeye.VerifyServiceOperation) -> Swift.Void)? = nil, consentSkipMode: Verifeye.ConsentSkipMode? = nil, headless: Swift.Bool = false, headlessCallbacks: Verifeye.HeadlessCallbacks? = nil, showVerificationSessionId: Swift.Bool = false, apiBaseUrlOverride: Swift.String? = nil)
+  @_Concurrency.MainActor @preconcurrency public var body: some SwiftUICore.View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s8Verifeye14VerifyVerifierV4bodyQrvp", 0) __
+}
+extension Verifeye.ConsentSkipMode : Swift.Equatable {}
+extension Verifeye.ConsentSkipMode : Swift.Hashable {}
+extension Verifeye.ConsentSkipMode : Swift.RawRepresentable {}
+extension Verifeye.Region : Swift.Equatable {}
+extension Verifeye.Region : Swift.Hashable {}
+extension Verifeye.VerifyServiceOperation : Swift.Equatable {}
+extension Verifeye.VerifyServiceOperation : Swift.Hashable {}
+extension Verifeye.VerifyServiceOperation : Swift.RawRepresentable {}
+extension Verifeye.VerifyVerifier : Swift.Sendable {}
