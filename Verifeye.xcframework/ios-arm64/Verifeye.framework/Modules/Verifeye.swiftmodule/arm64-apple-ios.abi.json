@@ -3383,9 +3383,16 @@
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Domain\/Camera\/CryptoChainHasher.swift",
       "kind": "Array",
-      "offset": 210,
+      "offset": 242,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Domain\/Camera\/CryptoChainHasher.swift",
+      "kind": "StringLiteral",
+      "offset": 1146,
+      "length": 18,
+      "value": "\"0123456789abcdef\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Presentation\/UI\/Dialogs.swift",
@@ -3418,21 +3425,28 @@
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Domain\/Model\/FailedReason.swift",
       "kind": "StringLiteral",
-      "offset": 182,
+      "offset": 186,
+      "length": 24,
+      "value": "\"MOBILE_LANDSCAPE_ERROR\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Domain\/Model\/FailedReason.swift",
+      "kind": "StringLiteral",
+      "offset": 245,
       "length": 19,
       "value": "\"LIVENESS_CANCELED\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Domain\/Model\/FailedReason.swift",
       "kind": "StringLiteral",
-      "offset": 235,
+      "offset": 298,
       "length": 18,
       "value": "\"THROTTLING_LIMIT\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Domain\/Model\/FailedReason.swift",
       "kind": "StringLiteral",
-      "offset": 286,
+      "offset": 349,
       "length": 17,
       "value": "\"SESSION_TIMEOUT\""
     },
@@ -3540,6 +3554,41 @@
       "offset": 959,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
+      "kind": "StringLiteral",
+      "offset": 5173,
+      "length": 13,
+      "value": "\"en_US_POSIX\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
+      "kind": "StringLiteral",
+      "offset": 5238,
+      "length": 5,
+      "value": "\"UTC\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
+      "kind": "StringLiteral",
+      "offset": 5276,
+      "length": 30,
+      "value": "\"yyyy-MM-dd'T'HH:mm:ss.SSS'Z'\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
+      "kind": "StringLiteral",
+      "offset": 5484,
+      "length": 13,
+      "value": "\"en_US_POSIX\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
+      "kind": "StringLiteral",
+      "offset": 5530,
+      "length": 32,
+      "value": "\"yyyy-MM-dd'T'HH:mm:ss.SSSZZZZZ\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Presentation\/UI\/LivenessView.swift",
@@ -3852,42 +3901,42 @@
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 20708,
+      "offset": 21499,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 20712,
+      "offset": 21503,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 20717,
+      "offset": 21508,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 20774,
+      "offset": 21565,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 20818,
+      "offset": 21609,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "StringLiteral",
-      "offset": 20862,
+      "offset": 21653,
       "length": 52,
       "value": "\"An error occurred during initializing the session!\""
     },
