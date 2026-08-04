@@ -40,6 +40,9 @@ public enum Region {
     get
   }
 }
+public enum VerifeyeBuild {
+  public static let sdkVersion: Swift.String
+}
 public enum VerifeyePresenter {
   @_Concurrency.MainActor public static func present(from presenting: UIKit.UIViewController, request: Verifeye.VerifeyeRequest, completion: @escaping (Verifeye.VerifeyeResult) -> Swift.Void)
 }
