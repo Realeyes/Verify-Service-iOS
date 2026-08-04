@@ -1401,13 +1401,6 @@
         "moduleName": "Verifeye"
       },
       {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "Verifeye"
-      },
-      {
         "kind": "TypeDecl",
         "name": "VerifeyeBuild",
         "printedName": "VerifeyeBuild",
@@ -3528,6 +3521,13 @@
       "value": "\"SESSION_TIMEOUT\""
     },
     {
+      "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/GeneratedVersion.swift",
+      "kind": "StringLiteral",
+      "offset": 141,
+      "length": 7,
+      "value": "\"1.0.6\""
+    },
+    {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Data\/Camera\/ImageUtil.swift",
       "kind": "IntegerLiteral",
       "offset": 95,
@@ -3855,20 +3855,6 @@
       "offset": 66,
       "length": 33,
       "value": "\"ai.realeyes.verifeye.techUserId\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/VerifeyeBuild.swift",
-      "kind": "StringLiteral",
-      "offset": 144,
-      "length": 28,
-      "value": "\"CFBundleShortVersionString\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/VerifeyeBuild.swift",
-      "kind": "StringLiteral",
-      "offset": 188,
-      "length": 9,
-      "value": "\"unknown\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service\/Verify-Service\/monorepo\/verify-sdk-ios\/Sources\/Verifeye\/Util\/VerifeyeLog.swift",
