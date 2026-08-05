@@ -18,7 +18,7 @@ In Xcode: **File → Add Package Dependencies…** and enter this repository URL
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/Realeyes/Verify-Service-iOS", from: "1.0.2")
+    .package(url: "https://github.com/Realeyes/Verify-Service-iOS", from: "1.0.0")
 ]
 ```
 
