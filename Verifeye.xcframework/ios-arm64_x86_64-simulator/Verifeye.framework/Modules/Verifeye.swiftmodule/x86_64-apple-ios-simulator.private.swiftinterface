@@ -43,6 +43,11 @@ public enum Region {
 public enum VerifeyeBuild {
   public static let sdkVersion: Swift.String
 }
+public struct VerifeyeColors {
+  public var indicator: SwiftUICore.Color?
+  public var muted: SwiftUICore.Color?
+  public init(indicator: SwiftUICore.Color? = nil, muted: SwiftUICore.Color? = nil)
+}
 public enum VerifeyePresenter {
   @_Concurrency.MainActor public static func present(from presenting: UIKit.UIViewController, request: Verifeye.VerifeyeRequest, completion: @escaping (Verifeye.VerifeyeResult) -> Swift.Void)
 }
@@ -53,7 +58,9 @@ public struct VerifeyeRequest {
   public let consentSkipMode: Verifeye.ConsentSkipMode?
   public let headless: Swift.Bool
   public let showVerificationSessionId: Swift.Bool
-  public init(sessionId: Swift.String, accessToken: Swift.String, region: Verifeye.Region = .eu, consentSkipMode: Verifeye.ConsentSkipMode? = nil, headless: Swift.Bool = false, showVerificationSessionId: Swift.Bool = false)
+  public let accessibilityMode: Swift.Bool
+  public let colors: Verifeye.VerifeyeColors?
+  public init(sessionId: Swift.String, accessToken: Swift.String, region: Verifeye.Region = .eu, consentSkipMode: Verifeye.ConsentSkipMode? = nil, headless: Swift.Bool = false, showVerificationSessionId: Swift.Bool = false, accessibilityMode: Swift.Bool = false, colors: Verifeye.VerifeyeColors? = nil)
 }
 public enum VerifeyeResult {
   case completed(sessionId: Swift.String)
@@ -72,7 +79,7 @@ public enum VerifyServiceOperation : Swift.String {
   }
 }
 @_Concurrency.MainActor @preconcurrency public struct VerifyVerifier : SwiftUICore.View {
-  @_Concurrency.MainActor @preconcurrency public init(sessionId: Swift.String, accessToken: Swift.String, onVerificationCompleted: @escaping (Swift.String) -> Swift.Void, region: Verifeye.Region = .eu, onServiceError: ((Verifeye.VerifyServiceOperation) -> Swift.Void)? = nil, consentSkipMode: Verifeye.ConsentSkipMode? = nil, headless: Swift.Bool = false, headlessCallbacks: Verifeye.HeadlessCallbacks? = nil, showVerificationSessionId: Swift.Bool = false, apiBaseUrlOverride: Swift.String? = nil)
+  @_Concurrency.MainActor @preconcurrency public init(sessionId: Swift.String, accessToken: Swift.String, onVerificationCompleted: @escaping (Swift.String) -> Swift.Void, region: Verifeye.Region = .eu, onServiceError: ((Verifeye.VerifyServiceOperation) -> Swift.Void)? = nil, consentSkipMode: Verifeye.ConsentSkipMode? = nil, headless: Swift.Bool = false, headlessCallbacks: Verifeye.HeadlessCallbacks? = nil, showVerificationSessionId: Swift.Bool = false, apiBaseUrlOverride: Swift.String? = nil, language: Swift.String? = nil, languageOverrides: [Swift.String : Swift.String]? = nil, accessibilityMode: Swift.Bool = false, colors: Verifeye.VerifeyeColors? = nil)
   @_Concurrency.MainActor @preconcurrency public var body: some SwiftUICore.View {
     get
   }

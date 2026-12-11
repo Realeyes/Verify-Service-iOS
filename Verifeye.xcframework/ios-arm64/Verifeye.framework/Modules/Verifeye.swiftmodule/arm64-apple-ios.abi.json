@@ -55,6 +55,13 @@
       },
       {
         "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "Verifeye"
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -71,6 +78,13 @@
         "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "Verifeye"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "Verifeye"
       },
@@ -456,6 +470,13 @@
         "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "Verifeye"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "Verifeye"
       },
@@ -1479,6 +1500,317 @@
       },
       {
         "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "Verifeye"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "VerifeyeColors",
+        "printedName": "VerifeyeColors",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "indicator",
+            "printedName": "indicator",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SwiftUI.Color?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Verifeye0A6ColorsV9indicator7SwiftUI5ColorVSgvp",
+            "mangledName": "$s8Verifeye0A6ColorsV9indicator7SwiftUI5ColorVSgvp",
+            "moduleName": "Verifeye",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "SwiftUI.Color?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Color",
+                        "printedName": "SwiftUI.Color",
+                        "usr": "s:7SwiftUI5ColorV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Verifeye0A6ColorsV9indicator7SwiftUI5ColorVSgvg",
+                "mangledName": "$s8Verifeye0A6ColorsV9indicator7SwiftUI5ColorVSgvg",
+                "moduleName": "Verifeye",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "SwiftUI.Color?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Color",
+                        "printedName": "SwiftUI.Color",
+                        "usr": "s:7SwiftUI5ColorV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Verifeye0A6ColorsV9indicator7SwiftUI5ColorVSgvs",
+                "mangledName": "$s8Verifeye0A6ColorsV9indicator7SwiftUI5ColorVSgvs",
+                "moduleName": "Verifeye",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Verifeye0A6ColorsV9indicator7SwiftUI5ColorVSgvM",
+                "mangledName": "$s8Verifeye0A6ColorsV9indicator7SwiftUI5ColorVSgvM",
+                "moduleName": "Verifeye",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "muted",
+            "printedName": "muted",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SwiftUI.Color?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Verifeye0A6ColorsV5muted7SwiftUI5ColorVSgvp",
+            "mangledName": "$s8Verifeye0A6ColorsV5muted7SwiftUI5ColorVSgvp",
+            "moduleName": "Verifeye",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "SwiftUI.Color?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Color",
+                        "printedName": "SwiftUI.Color",
+                        "usr": "s:7SwiftUI5ColorV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Verifeye0A6ColorsV5muted7SwiftUI5ColorVSgvg",
+                "mangledName": "$s8Verifeye0A6ColorsV5muted7SwiftUI5ColorVSgvg",
+                "moduleName": "Verifeye",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "SwiftUI.Color?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Color",
+                        "printedName": "SwiftUI.Color",
+                        "usr": "s:7SwiftUI5ColorV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Verifeye0A6ColorsV5muted7SwiftUI5ColorVSgvs",
+                "mangledName": "$s8Verifeye0A6ColorsV5muted7SwiftUI5ColorVSgvs",
+                "moduleName": "Verifeye",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Verifeye0A6ColorsV5muted7SwiftUI5ColorVSgvM",
+                "mangledName": "$s8Verifeye0A6ColorsV5muted7SwiftUI5ColorVSgvM",
+                "moduleName": "Verifeye",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(indicator:muted:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "VerifeyeColors",
+                "printedName": "Verifeye.VerifeyeColors",
+                "usr": "s:8Verifeye0A6ColorsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SwiftUI.Color?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SwiftUI.Color?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8Verifeye0A6ColorsV9indicator5mutedAC7SwiftUI5ColorVSg_AItcfc",
+            "mangledName": "$s8Verifeye0A6ColorsV9indicator5mutedAC7SwiftUI5ColorVSg_AItcfc",
+            "moduleName": "Verifeye",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:8Verifeye0A6ColorsV",
+        "mangledName": "$s8Verifeye0A6ColorsV",
+        "moduleName": "Verifeye",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -1902,9 +2234,115 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "accessibilityMode",
+            "printedName": "accessibilityMode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Verifeye0A7RequestV17accessibilityModeSbvp",
+            "mangledName": "$s8Verifeye0A7RequestV17accessibilityModeSbvp",
+            "moduleName": "Verifeye",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Verifeye0A7RequestV17accessibilityModeSbvg",
+                "mangledName": "$s8Verifeye0A7RequestV17accessibilityModeSbvg",
+                "moduleName": "Verifeye",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "colors",
+            "printedName": "colors",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Verifeye.VerifeyeColors?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VerifeyeColors",
+                    "printedName": "Verifeye.VerifeyeColors",
+                    "usr": "s:8Verifeye0A6ColorsV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8Verifeye0A7RequestV6colorsAA0A6ColorsVSgvp",
+            "mangledName": "$s8Verifeye0A7RequestV6colorsAA0A6ColorsVSgvp",
+            "moduleName": "Verifeye",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Verifeye.VerifeyeColors?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VerifeyeColors",
+                        "printedName": "Verifeye.VerifeyeColors",
+                        "usr": "s:8Verifeye0A6ColorsV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8Verifeye0A7RequestV6colorsAA0A6ColorsVSgvg",
+                "mangledName": "$s8Verifeye0A7RequestV6colorsAA0A6ColorsVSgvg",
+                "moduleName": "Verifeye",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(sessionId:accessToken:region:consentSkipMode:headless:showVerificationSessionId:)",
+            "printedName": "init(sessionId:accessToken:region:consentSkipMode:headless:showVerificationSessionId:accessibilityMode:colors:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -1959,11 +2397,33 @@
                 "printedName": "Swift.Bool",
                 "hasDefaultArg": true,
                 "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Verifeye.VerifeyeColors?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VerifeyeColors",
+                    "printedName": "Verifeye.VerifeyeColors",
+                    "usr": "s:8Verifeye0A6ColorsV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:8Verifeye0A7RequestV9sessionId11accessToken6region15consentSkipMode8headless023showVerificationSessionD0ACSS_SSAA6RegionOAA07ConsentiJ0OSgS2btcfc",
-            "mangledName": "$s8Verifeye0A7RequestV9sessionId11accessToken6region15consentSkipMode8headless023showVerificationSessionD0ACSS_SSAA6RegionOAA07ConsentiJ0OSgS2btcfc",
+            "usr": "s:8Verifeye0A7RequestV9sessionId11accessToken6region15consentSkipMode8headless023showVerificationSessionD0013accessibilityJ06colorsACSS_SSAA6RegionOAA07ConsentiJ0OSgS3bAA0A6ColorsVSgtcfc",
+            "mangledName": "$s8Verifeye0A7RequestV9sessionId11accessToken6region15consentSkipMode8headless023showVerificationSessionD0013accessibilityJ06colorsACSS_SSAA6RegionOAA07ConsentiJ0OSgS3bAA0A6ColorsVSgtcfc",
             "moduleName": "Verifeye",
             "declAttributes": [
               "AccessControl",
@@ -2208,6 +2668,20 @@
             "mangledName": "$ss9EscapableP"
           }
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "Verifeye"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "Verifeye"
       },
       {
         "kind": "Import",
@@ -2587,7 +3061,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(sessionId:accessToken:onVerificationCompleted:region:onServiceError:consentSkipMode:headless:headlessCallbacks:showVerificationSessionId:apiBaseUrlOverride:)",
+            "printedName": "init(sessionId:accessToken:onVerificationCompleted:region:onServiceError:consentSkipMode:headless:headlessCallbacks:showVerificationSessionId:apiBaseUrlOverride:language:languageOverrides:accessibilityMode:colors:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -2717,11 +3191,77 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String : Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.String : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Verifeye.VerifeyeColors?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "VerifeyeColors",
+                    "printedName": "Verifeye.VerifeyeColors",
+                    "usr": "s:8Verifeye0A6ColorsV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:8Verifeye14VerifyVerifierV9sessionId11accessToken23onVerificationCompleted6region0H12ServiceError15consentSkipMode8headless0Q9Callbacks04showi7SessionE018apiBaseUrlOverrideACSS_SSySScAA6RegionOyAA0bL9OperationOcSgAA07ConsentoP0OSgSbAA08HeadlessR0VSgSbSSSgtcfc",
-            "mangledName": "$s8Verifeye14VerifyVerifierV9sessionId11accessToken23onVerificationCompleted6region0H12ServiceError15consentSkipMode8headless0Q9Callbacks04showi7SessionE018apiBaseUrlOverrideACSS_SSySScAA6RegionOyAA0bL9OperationOcSgAA07ConsentoP0OSgSbAA08HeadlessR0VSgSbSSSgtcfc",
+            "usr": "s:8Verifeye14VerifyVerifierV9sessionId11accessToken23onVerificationCompleted6region0H12ServiceError15consentSkipMode8headless0Q9Callbacks04showi7SessionE018apiBaseUrlOverride8language0Y9Overrides013accessibilityP06colorsACSS_SSySScAA6RegionOyAA0bL9OperationOcSgAA07ConsentoP0OSgSbAA08HeadlessR0VSgSbSSSgA1_SDyS2SGSgSbAA0A6ColorsVSgtcfc",
+            "mangledName": "$s8Verifeye14VerifyVerifierV9sessionId11accessToken23onVerificationCompleted6region0H12ServiceError15consentSkipMode8headless0Q9Callbacks04showi7SessionE018apiBaseUrlOverride8language0Y9Overrides013accessibilityP06colorsACSS_SSySScAA6RegionOyAA0bL9OperationOcSgAA07ConsentoP0OSgSbAA08HeadlessR0VSgSbSSSgA1_SDyS2SGSgSbAA0A6ColorsVSgtcfc",
             "moduleName": "Verifeye",
             "declAttributes": [
               "Preconcurrency",
@@ -2970,58 +3510,184 @@
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
       "kind": "StringLiteral",
-      "offset": 380,
+      "offset": 371,
+      "length": 16,
+      "value": "\"ConsentGranted\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
+      "kind": "StringLiteral",
+      "offset": 429,
       "length": 25,
       "value": "\"CameraPermissionGranted\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
       "kind": "StringLiteral",
-      "offset": 446,
+      "offset": 495,
       "length": 24,
       "value": "\"CameraPermissionDenied\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
       "kind": "StringLiteral",
-      "offset": 504,
+      "offset": 553,
       "length": 22,
       "value": "\"LivenessCheckStarted\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
       "kind": "StringLiteral",
-      "offset": 559,
+      "offset": 608,
       "length": 21,
       "value": "\"LivenessCheckPassed\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
       "kind": "StringLiteral",
-      "offset": 613,
+      "offset": 662,
       "length": 21,
       "value": "\"LivenessCheckFailed\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
       "kind": "StringLiteral",
-      "offset": 669,
+      "offset": 718,
       "length": 18,
       "value": "\"ClientSideFailed\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
       "kind": "StringLiteral",
-      "offset": 727,
+      "offset": 776,
       "length": 23,
       "value": "\"VerificationCompleted\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
       "kind": "StringLiteral",
-      "offset": 783,
+      "offset": 832,
       "length": 16,
       "value": "\"StatsCollected\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
+      "kind": "StringLiteral",
+      "offset": 904,
+      "length": 17,
+      "value": "\"ExplicitGranted\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
+      "kind": "StringLiteral",
+      "offset": 947,
+      "length": 9,
+      "value": "\"Skipped\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
+      "kind": "StringLiteral",
+      "offset": 979,
+      "length": 6,
+      "value": "\"Auto\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Analytics\/AnalyticsEvent.swift",
+      "kind": "StringLiteral",
+      "offset": 1012,
+      "length": 10,
+      "value": "\"Headless\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 131,
+      "length": 4,
+      "value": "0x0E"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 138,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 150,
+      "length": 4,
+      "value": "0xA3"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 157,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 168,
+      "length": 4,
+      "value": "0x72"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 175,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 224,
+      "length": 4,
+      "value": "0x75"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 231,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 243,
+      "length": 4,
+      "value": "0x75"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 250,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 261,
+      "length": 4,
+      "value": "0x75"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "IntegerLiteral",
+      "offset": 268,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Appearance.swift",
+      "kind": "BooleanLiteral",
+      "offset": 309,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Camera\/BestFaceSelector.swift",
@@ -3297,37 +3963,44 @@
       "value": "\"https:\/\/realeyes.ai\/privacy-policy\/\""
     },
     {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Brand.swift",
+      "kind": "StringLiteral",
+      "offset": 637,
+      "length": 38,
+      "value": "\"https:\/\/realeyes.ai\/terms-for-users\/\""
+    },
+    {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/BrandComponents.swift",
       "kind": "BooleanLiteral",
-      "offset": 1720,
+      "offset": 2314,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/BrandComponents.swift",
       "kind": "IntegerLiteral",
-      "offset": 3563,
+      "offset": 4301,
       "length": 2,
       "value": "44"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/BrandComponents.swift",
       "kind": "IntegerLiteral",
-      "offset": 3595,
+      "offset": 4333,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/BrandComponents.swift",
       "kind": "BooleanLiteral",
-      "offset": 3630,
+      "offset": 4368,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/BrandComponents.swift",
       "kind": "IntegerLiteral",
-      "offset": 4153,
+      "offset": 4999,
       "length": 3,
       "value": "130"
     },
@@ -3397,28 +4070,28 @@
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/CaptureView.swift",
       "kind": "BooleanLiteral",
-      "offset": 128,
+      "offset": 134,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/CaptureView.swift",
       "kind": "StringLiteral",
-      "offset": 728,
+      "offset": 778,
       "length": 36,
       "value": "\"ai.realeyes.verifeye.capture.image\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/CaptureView.swift",
       "kind": "IntegerLiteral",
-      "offset": 801,
+      "offset": 851,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/CaptureView.swift",
       "kind": "BooleanLiteral",
-      "offset": 827,
+      "offset": 877,
       "length": 5,
       "value": "false"
     },
@@ -3467,7 +4140,7 @@
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/Dialogs.swift",
       "kind": "IntegerLiteral",
-      "offset": 5626,
+      "offset": 6902,
       "length": 2,
       "value": "60"
     },
@@ -3477,6 +4150,20 @@
       "offset": 429,
       "length": 4,
       "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Camera\/FaceSizeCheck.swift",
+      "kind": "IntegerLiteral",
+      "offset": 193,
+      "length": 3,
+      "value": "112"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Camera\/FaceSizeCheck.swift",
+      "kind": "BooleanLiteral",
+      "offset": 271,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Domain\/Model\/FailedReason.swift",
@@ -3525,7 +4212,7 @@
       "kind": "StringLiteral",
       "offset": 141,
       "length": 7,
-      "value": "\"1.0.2\""
+      "value": "\"1.1.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Camera\/ImageUtil.swift",
@@ -3600,84 +4287,91 @@
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
       "kind": "StringLiteral",
-      "offset": 807,
+      "offset": 799,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
       "kind": "StringLiteral",
-      "offset": 842,
+      "offset": 834,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
+      "kind": "StringLiteral",
+      "offset": 865,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
       "kind": "IntegerLiteral",
-      "offset": 889,
+      "offset": 912,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
       "kind": "IntegerLiteral",
-      "offset": 918,
+      "offset": 941,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
       "kind": "Array",
-      "offset": 959,
+      "offset": 982,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
       "kind": "StringLiteral",
-      "offset": 5744,
+      "offset": 6565,
       "length": 13,
       "value": "\"en_US_POSIX\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
       "kind": "StringLiteral",
-      "offset": 5809,
+      "offset": 6630,
       "length": 5,
       "value": "\"UTC\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
       "kind": "StringLiteral",
-      "offset": 5847,
+      "offset": 6668,
       "length": 30,
       "value": "\"yyyy-MM-dd'T'HH:mm:ss.SSS'Z'\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
       "kind": "StringLiteral",
-      "offset": 6055,
+      "offset": 6876,
       "length": 13,
       "value": "\"en_US_POSIX\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Analytics\/KinesisAnalytics.swift",
       "kind": "StringLiteral",
-      "offset": 6101,
+      "offset": 6922,
       "length": 32,
       "value": "\"yyyy-MM-dd'T'HH:mm:ss.SSSZZZZZ\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/LivenessView.swift",
       "kind": "BooleanLiteral",
-      "offset": 258,
+      "offset": 310,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/LivenessView.swift",
       "kind": "BooleanLiteral",
-      "offset": 302,
+      "offset": 354,
       "length": 5,
       "value": "false"
     },
@@ -3880,135 +4574,219 @@
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Contract\/VerifeyeRequest.swift",
       "kind": "BooleanLiteral",
-      "offset": 1075,
+      "offset": 1427,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Contract\/VerifeyeRequest.swift",
       "kind": "BooleanLiteral",
-      "offset": 1124,
+      "offset": 1476,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Contract\/VerifeyeRequest.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1517,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/DI\/VerifeyeResolver.swift",
       "kind": "StringLiteral",
-      "offset": 774,
+      "offset": 822,
       "length": 3,
       "value": "\"-\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/DI\/VerifeyeResolver.swift",
       "kind": "StringLiteral",
-      "offset": 785,
+      "offset": 833,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/DI\/VerifeyeResolver.swift",
       "kind": "FloatLiteral",
-      "offset": 1058,
+      "offset": 1106,
       "length": 11,
       "value": "1000000.0"
     },
     {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/i18n\/VerifeyeTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 208,
+      "length": 4,
+      "value": "\"en\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/i18n\/VerifeyeTexts.swift",
+      "kind": "BooleanLiteral",
+      "offset": 240,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/i18n\/VerifeyeTexts.swift",
+      "kind": "Dictionary",
+      "offset": 422,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/i18n\/VerifeyeTexts.swift",
+      "kind": "Dictionary",
+      "offset": 721,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/i18n\/VerifeyeTexts.swift",
+      "kind": "Dictionary",
+      "offset": 851,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/i18n\/VerifeyeTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 2235,
+      "length": 4,
+      "value": "\"en\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/i18n\/VerifeyeTexts.swift",
+      "kind": "Dictionary",
+      "offset": 2422,
+      "length": 459,
+      "value": "[(\"en\", \"en\"), (\"bg\", \"bg\"), (\"cs\", \"cs\"), (\"da\", \"da\"), (\"de\", \"de\"), (\"el\", \"el\"), (\"es\", \"es\"), (\"et\", \"et\"), (\"fi\", \"fi\"), (\"fr\", \"fr\"), (\"hu\", \"hu\"), (\"id\", \"id\"), (\"it\", \"it\"), (\"ja\", \"ja\"), (\"ko\", \"ko\"), (\"lt\", \"lt\"), (\"lv\", \"lv\"), (\"nb\", \"nb\"), (\"nl\", \"nl\"), (\"pl\", \"pl\"), (\"pt-br\", \"pt-BR\"), (\"pt-pt\", \"pt-PT\"), (\"ro\", \"ro\"), (\"ru\", \"ru\"), (\"sk\", \"sk\"), (\"sl\", \"sl\"), (\"sv\", \"sv\"), (\"tr\", \"tr\"), (\"uk\", \"uk\"), (\"zh-hans\", \"zh-Hans\"), (\"zh-hant\", \"zh-Hant\")]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/i18n\/VerifeyeTexts.swift",
+      "kind": "Dictionary",
+      "offset": 2933,
+      "length": 207,
+      "value": "[(\"pt\", \"pt-pt\"), (\"zh\", \"zh-hans\"), (\"zh-cn\", \"zh-hans\"), (\"zh-sg\", \"zh-hans\"), (\"zh-my\", \"zh-hans\"), (\"zh-tw\", \"zh-hant\"), (\"zh-hk\", \"zh-hant\"), (\"zh-mo\", \"zh-hant\"), (\"no\", \"nb\"), (\"nn\", \"nb\")]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/i18n\/VerifeyeTexts.swift",
+      "kind": "Dictionary",
+      "offset": 4756,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Data\/Remote\/VerificationApi.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3602,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationContracts.swift",
+      "kind": "IntegerLiteral",
+      "offset": 290,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationContracts.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1089,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1039,
+      "offset": 1076,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1170,
+      "offset": 1207,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1204,
+      "offset": 1241,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1239,
+      "offset": 1276,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1278,
+      "offset": 1315,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1309,
+      "offset": 1346,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "StringLiteral",
-      "offset": 1778,
+      "offset": 1845,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 1912,
+      "offset": 1979,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 21579,
+      "offset": 24241,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 21583,
+      "offset": 24245,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 21588,
+      "offset": 24250,
       "length": 4,
       "value": "1000"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 21645,
+      "offset": 24307,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 21689,
+      "offset": 24351,
       "length": 1,
       "value": "2"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/VerificationViewModel.swift",
-      "kind": "StringLiteral",
-      "offset": 21733,
-      "length": 52,
-      "value": "\"An error occurred during initializing the session!\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/VerifyServiceOperation.swift",
@@ -4041,84 +4819,91 @@
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/VerifyVerifier.swift",
       "kind": "BooleanLiteral",
-      "offset": 3086,
+      "offset": 4077,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/VerifyVerifier.swift",
       "kind": "BooleanLiteral",
-      "offset": 3188,
+      "offset": 4179,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/VerifyVerifier.swift",
+      "kind": "BooleanLiteral",
+      "offset": 4348,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/VideoCaptureView.swift",
       "kind": "IntegerLiteral",
-      "offset": 514,
+      "offset": 520,
       "length": 3,
       "value": "640"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/VideoCaptureView.swift",
       "kind": "IntegerLiteral",
-      "offset": 559,
+      "offset": 565,
       "length": 3,
       "value": "480"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/VideoCaptureView.swift",
       "kind": "IntegerLiteral",
-      "offset": 610,
+      "offset": 616,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/VideoCaptureView.swift",
       "kind": "IntegerLiteral",
-      "offset": 663,
+      "offset": 669,
       "length": 3,
       "value": "700"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/VideoCaptureView.swift",
       "kind": "IntegerLiteral",
-      "offset": 706,
+      "offset": 712,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/VideoCaptureView.swift",
       "kind": "StringLiteral",
-      "offset": 898,
+      "offset": 904,
       "length": 36,
       "value": "\"ai.realeyes.verifeye.capture.video\""
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/VideoCaptureView.swift",
       "kind": "IntegerLiteral",
-      "offset": 965,
+      "offset": 971,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/VideoCaptureView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1002,
+      "offset": 1008,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/VideoCaptureView.swift",
       "kind": "IntegerLiteral",
-      "offset": 1040,
+      "offset": 1046,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/Verify-Service-iOS-Internal\/Verify-Service-iOS-Internal\/Sources\/Verifeye\/Presentation\/UI\/VideoCaptureView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1066,
+      "offset": 1072,
       "length": 5,
       "value": "false"
     },
